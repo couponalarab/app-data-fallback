@@ -1,6 +1,6 @@
 {
-  "version": "1.0.2",
-  "updatedAt": "2026-12-08T18:51:15.653Z",
+  "version": "1.0.3",
+  "updatedAt": "2026-12-08T19:03:33.506Z",
   "announcementAr": "🎉 أقوى عروض اليوم في الرياض وجميع المدن - وفّر حتى 70% مع كبرى المتاجر العالمية والمحلية!",
   "announcementEn": "🎉 Today's top offers in Riyadh and all cities - Save up to 70% on top global & local brands!",
   "announcementBar": {
@@ -44,12 +44,21 @@
       {
         "id": "ann-1796755545933-3pio",
         "text": {
-          "ar": "",
-          "en": ""
+          "ar": "خصم حصري 15% من ليفيل شوز",
+          "en": "Exclusive discount 15% on level shoes"
         },
         "action": {
-          "type": "none"
-        }
+          "type": "coupon",
+          "targetId": "c_1796754569714"
+        },
+        "countries": [
+          "SA",
+          "AE",
+          "KW",
+          "QA",
+          "BH",
+          "OM"
+        ]
       }
     ]
   },
@@ -4442,10 +4451,10 @@
   ],
   "shareBaseUrl": "https://couponalarab-share.vercel.app",
   "meta": {
-    "versionUrl": "https://raw.githubusercontent.com/couponalarab/app-data-fallback/main/version.json",
-    "dataUrl": "https://raw.githubusercontent.com/couponalarab/app-data-fallback/main/coupons.json",
-    "fallbackVersionUrl": "https://raw.githubusercontent.com/couponalarab/app-data-fallback/main/version.json",
-    "fallbackDataUrl": "https://raw.githubusercontent.com/couponalarab/app-data-fallback/main/coupons.json"
+    "versionUrl": "https://raw.githubusercontent.com/couponalarab/app-data/main/version.json",
+    "dataUrl": "https://raw.githubusercontent.com/couponalarab/app-data/main/coupons.json",
+    "fallbackVersionUrl": "https://raw.githubusercontent.com/couponalarab/app-data/main/version.json",
+    "fallbackDataUrl": "https://raw.githubusercontent.com/couponalarab/app-data/main/coupons.json"
   },
   "trendingSearches": [
     "ليفيل شوز",
