@@ -1,6 +1,6 @@
 {
-  "version": "1.0.3",
-  "updatedAt": "2026-12-08T19:03:33.506Z",
+  "version": "1.0.4",
+  "updatedAt": "2026-12-08T19:20:01.660Z",
   "announcementAr": "🎉 أقوى عروض اليوم في الرياض وجميع المدن - وفّر حتى 70% مع كبرى المتاجر العالمية والمحلية!",
   "announcementEn": "🎉 Today's top offers in Riyadh and all cities - Save up to 70% on top global & local brands!",
   "announcementBar": {
@@ -89,14 +89,14 @@
       "headline": {
         "text": {
           "ar": "خصم استثنائي 15% لفترة محدودة",
-          "en": "Special 50% OFF Limited Time"
+          "en": "Special 15% OFF Limited Time"
         },
         "color": "#FFFFFF"
       },
       "subheadline": {
         "text": {
           "ar": "استمتعي بأقوى التخفيضات على أرقى الأحذية والحقائب",
-          "en": "Enjoy top savings with free delivery"
+          "en": "Enjoy top savings with our exclusive code"
         },
         "color": "#F3F4F6"
       },
@@ -138,14 +138,14 @@
       "headline": {
         "text": {
           "ar": "خصم استثنائي 10% لفترة محدودة",
-          "en": "Special 50% OFF Limited Time"
+          "en": "Special 10% OFF Limited Time"
         },
         "color": "#FFFFFF"
       },
       "subheadline": {
         "text": {
           "ar": "استمتع بأقوى التخفيضات على نون",
-          "en": "Enjoy top savings with free delivery"
+          "en": "Enjoy top savings on noon"
         },
         "color": "#F3F4F6"
       },
@@ -4451,10 +4451,10 @@
   ],
   "shareBaseUrl": "https://couponalarab-share.vercel.app",
   "meta": {
-    "versionUrl": "https://raw.githubusercontent.com/couponalarab/app-data-fallback/main/version.json",
-    "dataUrl": "https://raw.githubusercontent.com/couponalarab/app-data-fallback/main/coupons.json",
-    "fallbackVersionUrl": "https://raw.githubusercontent.com/couponalarab/app-data-fallback/main/version.json",
-    "fallbackDataUrl": "https://raw.githubusercontent.com/couponalarab/app-data-fallback/main/coupons.json"
+    "versionUrl": "https://raw.githubusercontent.com/couponalarab/app-data/main/version.json",
+    "dataUrl": "https://raw.githubusercontent.com/couponalarab/app-data/main/coupons.json",
+    "fallbackVersionUrl": "https://raw.githubusercontent.com/couponalarab/app-data/main/version.json",
+    "fallbackDataUrl": "https://raw.githubusercontent.com/couponalarab/app-data/main/coupons.json"
   },
   "trendingSearches": [
     "ليفيل شوز",
