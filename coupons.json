@@ -1,53 +1,37 @@
 {
-  "version": "1.0.1",
-  "updatedAt": "2026-11-12T12:31:38.721Z",
+  "version": "1.0.2",
+  "updatedAt": "2026-12-08T18:51:15.653Z",
   "announcementAr": "🎉 أقوى عروض اليوم في الرياض وجميع المدن - وفّر حتى 70% مع كبرى المتاجر العالمية والمحلية!",
   "announcementEn": "🎉 Today's top offers in Riyadh and all cities - Save up to 70% on top global & local brands!",
   "announcementBar": {
     "message": {
-      "ar": "أحذية وحقائب خيالية",
-      "en": "Designer Heels & Bags"
+      "ar": "احصل على خصم حصري من نون",
+      "en": "Don't miss Noon exclusive discount"
     },
     "action": {
       "type": "coupon",
-      "targetId": "c_1794314310761"
+      "targetId": "c_1794316032115"
     },
     "items": [
       {
-        "id": "ann-1794316855506-zrbg",
+        "id": "ann-1794486604599-0ym7",
         "text": {
-          "ar": "أحذية وحقائب خيالية",
-          "en": "Designer Heels & Bags"
+          "ar": "احصل على خصم حصري من نون",
+          "en": "Don't miss Noon exclusive discount"
         },
         "action": {
           "type": "coupon",
-          "targetId": "c_1794314310761"
-        }
-      },
-      {
-        "id": "item-1",
-        "text": {
-          "ar": "خصومات على ألعاب الأطفال",
-          "en": "Discounts on Toys"
-        },
-        "action": {
-          "type": "coupon",
-          "targetId": "c_1794313384352"
+          "targetId": "c_1794316032115"
         },
         "countries": [
-          "SA",
-          "AE",
-          "KW",
-          "QA",
-          "BH",
-          "OM"
+          "EG"
         ]
       },
       {
-        "id": "ann-1794316910242-jp7n",
+        "id": "ann-1796755334586-y3vj",
         "text": {
-          "ar": "خصومات على أفخم العطور",
-          "en": "Discounts on Perfumes"
+          "ar": "باقات مميزة من عطور أوسما",
+          "en": "Get special packages from Osma perfumes"
         },
         "action": {
           "type": "coupon",
@@ -58,37 +42,14 @@
         ]
       },
       {
-        "id": "ann-1794316983274-ol53",
+        "id": "ann-1796755545933-3pio",
         "text": {
-          "ar": "توفير على منتجات الأمهات",
-          "en": "Discount on your baby products"
+          "ar": "",
+          "en": ""
         },
         "action": {
-          "type": "coupon",
-          "targetId": "c_1794312191255"
-        },
-        "countries": [
-          "SA",
-          "AE",
-          "KW",
-          "QA",
-          "BH",
-          "OM"
-        ]
-      },
-      {
-        "id": "ann-1794486604599-0ym7",
-        "text": {
-          "ar": "خصم حصرى على نون",
-          "en": "Noon exclusive extra discount"
-        },
-        "action": {
-          "type": "coupon",
-          "targetId": "c_1794316032115"
-        },
-        "countries": [
-          "EG"
-        ]
+          "type": "none"
+        }
       }
     ]
   },
@@ -118,7 +79,7 @@
       },
       "headline": {
         "text": {
-          "ar": "خصم استثنائي 10% لفترة محدودة",
+          "ar": "خصم استثنائي 15% لفترة محدودة",
           "en": "Special 50% OFF Limited Time"
         },
         "color": "#FFFFFF"
@@ -138,7 +99,7 @@
         },
         "action": {
           "type": "coupon",
-          "targetId": "c_1794314310761"
+          "targetId": "c_1796754569714"
         }
       },
       "overlayColor": "#064E3B",
@@ -198,22 +159,16 @@
     }
   ],
   "featuredBrands": [
+    "level-shoes",
+    "osma",
     "bath-and-body-works",
     "bloomingdales",
-    "foot-locker",
-    "h&m",
-    "huawei",
-    "level-shoes",
-    "metro-brazil",
-    "mumzworld",
-    "namshi",
     "reef",
-    "osma",
-    "under-armour",
-    "victorias-secret",
+    "mumzworld",
+    "vogacloset",
     "waffarha",
     "noon",
-    "vogacloset"
+    "namshi"
   ],
   "hotDeals": [],
   "categories": [
@@ -1105,38 +1060,6 @@
       "bannerUrl": "https://www.myprotein.com/images?url=https://static.thcdn.com/widgets/83-en/13/original-Campaign_Teaser_Homepage_Banner-_1920x586px-105713.png&format=webp&auto=avif&width=1366&fit=cover"
     },
     {
-      "id": "nahdi",
-      "nameAr": "صيدلية النهدي",
-      "nameEn": "Nahdi Pharmacy",
-      "logoUrl": "https://cdn.jsdelivr.net/gh/couponalarab/app-data@main/brand-logo/nahdi.webp",
-      "coverUrl": "https://dam.nahdionline.com/transform/e19ebb25-0ff4-44b6-b75d-7cc13417ea7a/05_HP_PC_8_Nov_Desktop_Commercial-10",
-      "category": "healthandpharmacy",
-      "categories": [
-        "healthandpharmacy",
-        "skincare",
-        "haircare",
-        "beautyandpersonal care"
-      ],
-      "countries": [
-        "SA",
-        "AE",
-        "KW",
-        "QA",
-        "BH",
-        "OM",
-        "EG"
-      ],
-      "websiteUrl": "https://www.nahdionline.com/",
-      "rating": 4.8,
-      "totalReviews": 120,
-      "descriptionAr": "أكبر سلسلة صيدليات في السعودية للأدوية ومنتجات الصحة والجمال.",
-      "descriptionEn": "Saudi Arabia's largest pharmacy chain for medicine, health, and beauty products.",
-      "isFeatured": true,
-      "tags": [],
-      "logo": "https://cdn.jsdelivr.net/gh/couponalarab/app-data@main/brand-logo/nahdi.webp",
-      "bannerUrl": "https://dam.nahdionline.com/transform/e19ebb25-0ff4-44b6-b75d-7cc13417ea7a/05_HP_PC_8_Nov_Desktop_Commercial-10"
-    },
-    {
       "id": "namshi",
       "nameAr": "نمشي",
       "nameEn": "Namshi",
@@ -1321,29 +1244,6 @@
       "tags": [],
       "logo": "https://cdn.jsdelivr.net/gh/couponalarab/app-data@main/brand-logo/osma.webp",
       "bannerUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRR6ravxRqOWFRKXHr38BqlvbV_aL7ESiXlNneo0KPu9A&s=10"
-    },
-    {
-      "id": "raising-canes",
-      "nameAr": "ريزنج كينز",
-      "nameEn": "Raising Cane's",
-      "logoUrl": "https://cdn.jsdelivr.net/gh/couponalarab/app-data@main/brand-logo/raising-canes.webp",
-      "coverUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSI8MTff57Zv1WNqEkfEvfc0zEcicqWhm09qwj2lDjKPg&s=10",
-      "category": "restaurantsandcafés",
-      "categories": [
-        "restaurantsandcafés"
-      ],
-      "countries": [
-        "SA"
-      ],
-      "websiteUrl": "https://www.raisingcanesme.com/en/storelocator/rc-rsm-ksa",
-      "rating": 4.8,
-      "totalReviews": 120,
-      "descriptionAr": "سلسلة مطاعم وجبات سريعة أمريكية، مشهورة بأصابع الدجاج وصوصها المميز.",
-      "descriptionEn": "An American fast-food chain famous for chicken fingers and its signature sauce.",
-      "isFeatured": true,
-      "tags": [],
-      "logo": "https://cdn.jsdelivr.net/gh/couponalarab/app-data@main/brand-logo/raising-canes.webp",
-      "bannerUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSI8MTff57Zv1WNqEkfEvfc0zEcicqWhm09qwj2lDjKPg&s=10"
     },
     {
       "id": "reef",
@@ -2524,7 +2424,7 @@
         "BH",
         "OM"
       ],
-      "code": "PF42",
+      "code": "MMM8",
       "discount": "10% خصم",
       "discountType": "percentage",
       "discountValue": "10",
@@ -2762,7 +2662,7 @@
         "BH",
         "OM"
       ],
-      "code": "CH5",
+      "code": "PLD77",
       "discount": "10% خصم",
       "discountType": "percentage",
       "discountValue": "10",
@@ -2849,58 +2749,6 @@
         {
           "titleAr": "توجّه إلى فوت لوكر",
           "titleEn": "Visit Foot Locker",
-          "descAr": "افتح تطبيق المتجر أو موقعه الرسمي وأضف المنتجات المرغوبة لسلة التسوق.",
-          "descEn": "Open the store app or website and add your selected items to cart."
-        },
-        {
-          "titleAr": "الصق الكود عند الدفع",
-          "titleEn": "Paste & Save at Checkout",
-          "descAr": "الصق الكود في حقل \"الرمز الترويجي\" أو \"كوبون الخصم\" واستمتع بالتوفير الفوري.",
-          "descEn": "Paste the coupon into the promo code box to claim your instant savings."
-        }
-      ],
-      "termsList": []
-    },
-    {
-      "id": "c_1794314454193",
-      "storeId": "raising-canes",
-      "categoryId": "restaurantsandcafés",
-      "categoryIds": [
-        "restaurantsandcafés"
-      ],
-      "categories": [
-        "restaurantsandcafés"
-      ],
-      "countries": [
-        "SA"
-      ],
-      "code": "PF55XGWBU",
-      "discount": "40% خصم",
-      "discountType": "percentage",
-      "discountValue": "40",
-      "discountUnit": "percentage",
-      "offerType": "discount",
-      "badges": [],
-      "titleAr": "خصم 40% على أول طلب",
-      "titleEn": "40% OFF on your first order",
-      "descriptionAr": "استخدم الكود عند الدفع للحصول على الخصم الفوري",
-      "descriptionEn": "Use code at checkout to get instant discount",
-      "termsAr": "العرض سارٍ على جميع الأقسام بدون حد أدنى للطلب",
-      "termsEn": "Valid on all categories with no minimum spend",
-      "isExclusive": false,
-      "isVerified": true,
-      "expiryDate": "",
-      "usedCount": 250,
-      "howToUse": [
-        {
-          "titleAr": "انسخ رمز الكوبون",
-          "titleEn": "Copy Voucher Code",
-          "descAr": "اضغط على رمز الكوبون بالأعلى لحفظه في الحافظة فوراً.",
-          "descEn": "Tap on the voucher code above to copy it to clipboard."
-        },
-        {
-          "titleAr": "توجّه إلى ريزنج كينز",
-          "titleEn": "Visit Raising Cane's",
           "descAr": "افتح تطبيق المتجر أو موقعه الرسمي وأضف المنتجات المرغوبة لسلة التسوق.",
           "descEn": "Open the store app or website and add your selected items to cart."
         },
@@ -4355,18 +4203,254 @@
         }
       ],
       "termsList": []
+    },
+    {
+      "id": "c_1796753606364",
+      "storeId": "level-shoes",
+      "categoryId": "shoesandfootwear",
+      "categoryIds": [
+        "shoesandfootwear",
+        "bagsandaccessories"
+      ],
+      "categories": [
+        "shoesandfootwear",
+        "bagsandaccessories"
+      ],
+      "countries": [
+        "SA",
+        "AE",
+        "KW",
+        "QA",
+        "BH",
+        "OM"
+      ],
+      "code": "PL17",
+      "discount": "10% خصم",
+      "discountType": "percentage",
+      "discountValue": "10",
+      "discountUnit": "percentage",
+      "offerType": "discount",
+      "badges": [],
+      "titleAr": "خصم 10% على المنتجات المميزة بنجمة",
+      "titleEn": "10% OFF on starred products",
+      "descriptionAr": "استخدم الكود عند الدفع للحصول على الخصم الفوري",
+      "descriptionEn": "Use code at checkout to get instant discount",
+      "termsAr": "العرض سارٍ على جميع الأقسام بدون حد أدنى للطلب",
+      "termsEn": "Valid on all categories with no minimum spend",
+      "isExclusive": false,
+      "isVerified": true,
+      "expiryDate": "",
+      "usedCount": 250,
+      "howToUse": [
+        {
+          "titleAr": "انسخ رمز الكوبون",
+          "titleEn": "Copy Voucher Code",
+          "descAr": "اضغط على رمز الكوبون بالأعلى لحفظه في الحافظة فوراً.",
+          "descEn": "Tap on the voucher code above to copy it to clipboard."
+        },
+        {
+          "titleAr": "توجّه إلى ليفيل شوز",
+          "titleEn": "Visit Level Shoes",
+          "descAr": "افتح تطبيق المتجر أو موقعه الرسمي وأضف المنتجات المرغوبة لسلة التسوق.",
+          "descEn": "Open the store app or website and add your selected items to cart."
+        },
+        {
+          "titleAr": "الصق الكود عند الدفع",
+          "titleEn": "Paste & Save at Checkout",
+          "descAr": "الصق الكود في حقل \"الرمز الترويجي\" أو \"كوبون الخصم\" واستمتع بالتوفير الفوري.",
+          "descEn": "Paste the coupon into the promo code box to claim your instant savings."
+        }
+      ],
+      "termsList": []
+    },
+    {
+      "id": "c_1796754420248",
+      "storeId": "reef",
+      "categoryId": "perfumesandfragrances",
+      "categoryIds": [
+        "perfumesandfragrances"
+      ],
+      "categories": [
+        "perfumesandfragrances"
+      ],
+      "countries": [
+        "SA",
+        "AE",
+        "KW",
+        "QA",
+        "BH",
+        "OM"
+      ],
+      "code": "EEB4",
+      "discount": "5% خصم",
+      "discountType": "percentage",
+      "discountValue": "5",
+      "discountUnit": "percentage",
+      "offerType": "discount",
+      "badges": [],
+      "titleAr": "خصم 5% على جميع المنتجات",
+      "titleEn": "5% OFF on all products",
+      "descriptionAr": "استخدم الكود عند الدفع للحصول على الخصم الفوري",
+      "descriptionEn": "Use code at checkout to get instant discount",
+      "termsAr": "العرض سارٍ على جميع الأقسام بدون حد أدنى للطلب",
+      "termsEn": "Valid on all categories with no minimum spend",
+      "isExclusive": false,
+      "isVerified": true,
+      "expiryDate": "",
+      "usedCount": 250,
+      "howToUse": [
+        {
+          "titleAr": "انسخ رمز الكوبون",
+          "titleEn": "Copy Voucher Code",
+          "descAr": "اضغط على رمز الكوبون بالأعلى لحفظه في الحافظة فوراً.",
+          "descEn": "Tap on the voucher code above to copy it to clipboard."
+        },
+        {
+          "titleAr": "توجّه إلى ريف للعطور",
+          "titleEn": "Visit Reef Perfumes",
+          "descAr": "افتح تطبيق المتجر أو موقعه الرسمي وأضف المنتجات المرغوبة لسلة التسوق.",
+          "descEn": "Open the store app or website and add your selected items to cart."
+        },
+        {
+          "titleAr": "الصق الكود عند الدفع",
+          "titleEn": "Paste & Save at Checkout",
+          "descAr": "الصق الكود في حقل \"الرمز الترويجي\" أو \"كوبون الخصم\" واستمتع بالتوفير الفوري.",
+          "descEn": "Paste the coupon into the promo code box to claim your instant savings."
+        }
+      ],
+      "termsList": []
+    },
+    {
+      "id": "c_1796754569714",
+      "storeId": "level-shoes",
+      "categoryId": "shoesandfootwear",
+      "categoryIds": [
+        "shoesandfootwear",
+        "bagsandaccessories"
+      ],
+      "categories": [
+        "shoesandfootwear",
+        "bagsandaccessories"
+      ],
+      "countries": [
+        "SA",
+        "AE",
+        "KW",
+        "QA",
+        "BH",
+        "OM"
+      ],
+      "code": "CH5",
+      "discount": "15% خصم",
+      "discountType": "percentage",
+      "discountValue": "15",
+      "discountUnit": "percentage",
+      "offerType": "discount",
+      "badges": [],
+      "titleAr": "خصم 15% على المنتجات المميزة بنجمة",
+      "titleEn": "15% OFF on starred products",
+      "descriptionAr": "استخدم الكود عند الدفع للحصول على الخصم الفوري",
+      "descriptionEn": "Use code at checkout to get instant discount",
+      "termsAr": "العرض سارٍ على جميع الأقسام بدون حد أدنى للطلب",
+      "termsEn": "Valid on all categories with no minimum spend",
+      "isExclusive": false,
+      "isVerified": true,
+      "expiryDate": "",
+      "usedCount": 250,
+      "howToUse": [
+        {
+          "titleAr": "انسخ رمز الكوبون",
+          "titleEn": "Copy Voucher Code",
+          "descAr": "اضغط على رمز الكوبون بالأعلى لحفظه في الحافظة فوراً.",
+          "descEn": "Tap on the voucher code above to copy it to clipboard."
+        },
+        {
+          "titleAr": "توجّه إلى ليفيل شوز",
+          "titleEn": "Visit Level Shoes",
+          "descAr": "افتح تطبيق المتجر أو موقعه الرسمي وأضف المنتجات المرغوبة لسلة التسوق.",
+          "descEn": "Open the store app or website and add your selected items to cart."
+        },
+        {
+          "titleAr": "الصق الكود عند الدفع",
+          "titleEn": "Paste & Save at Checkout",
+          "descAr": "الصق الكود في حقل \"الرمز الترويجي\" أو \"كوبون الخصم\" واستمتع بالتوفير الفوري.",
+          "descEn": "Paste the coupon into the promo code box to claim your instant savings."
+        }
+      ],
+      "termsList": []
+    },
+    {
+      "id": "c_1796754770266",
+      "storeId": "dar-alamirat",
+      "categoryId": "beautyandpersonal care",
+      "categoryIds": [
+        "beautyandpersonal care",
+        "skincare",
+        "haircare",
+        "makeup",
+        "perfumesandfragrances"
+      ],
+      "categories": [
+        "beautyandpersonal care",
+        "skincare",
+        "haircare",
+        "makeup",
+        "perfumesandfragrances"
+      ],
+      "countries": [
+        "SA"
+      ],
+      "code": "CA",
+      "discount": "3% خصم",
+      "discountType": "percentage",
+      "discountValue": "3",
+      "discountUnit": "percentage",
+      "offerType": "discount",
+      "badges": [],
+      "titleAr": "خصم 3% على جميع المنتجات",
+      "titleEn": "3% OFF on all products",
+      "descriptionAr": "استخدم الكود عند الدفع للحصول على الخصم الفوري",
+      "descriptionEn": "Use code at checkout to get instant discount",
+      "termsAr": "العرض سارٍ على جميع الأقسام بدون حد أدنى للطلب",
+      "termsEn": "Valid on all categories with no minimum spend",
+      "isExclusive": true,
+      "isVerified": true,
+      "expiryDate": "",
+      "usedCount": 250,
+      "howToUse": [
+        {
+          "titleAr": "انسخ رمز الكوبون",
+          "titleEn": "Copy Voucher Code",
+          "descAr": "اضغط على رمز الكوبون بالأعلى لحفظه في الحافظة فوراً.",
+          "descEn": "Tap on the voucher code above to copy it to clipboard."
+        },
+        {
+          "titleAr": "توجّه إلى دار الأميرات",
+          "titleEn": "Visit Dar Alamirat",
+          "descAr": "افتح تطبيق المتجر أو موقعه الرسمي وأضف المنتجات المرغوبة لسلة التسوق.",
+          "descEn": "Open the store app or website and add your selected items to cart."
+        },
+        {
+          "titleAr": "الصق الكود عند الدفع",
+          "titleEn": "Paste & Save at Checkout",
+          "descAr": "الصق الكود في حقل \"الرمز الترويجي\" أو \"كوبون الخصم\" واستمتع بالتوفير الفوري.",
+          "descEn": "Paste the coupon into the promo code box to claim your instant savings."
+        }
+      ],
+      "termsList": []
     }
   ],
   "shareBaseUrl": "https://couponalarab-share.vercel.app",
   "meta": {
-    "versionUrl": "https://raw.githubusercontent.com/couponalarab/app-data-fallback/main/version.json",
-    "dataUrl": "https://raw.githubusercontent.com/couponalarab/app-data-fallback/main/coupons.json",
-    "fallbackVersionUrl": "https://raw.githubusercontent.com/couponalarab/app-data-bedrock/main/version.json",
-    "fallbackDataUrl": "https://raw.githubusercontent.com/couponalarab/app-data-bedrock/main/coupons.json"
+    "versionUrl": "https://raw.githubusercontent.com/couponalarab/app-data/main/version.json",
+    "dataUrl": "https://raw.githubusercontent.com/couponalarab/app-data/main/coupons.json",
+    "fallbackVersionUrl": "https://raw.githubusercontent.com/couponalarab/app-data/main/version.json",
+    "fallbackDataUrl": "https://raw.githubusercontent.com/couponalarab/app-data/main/coupons.json"
   },
   "trendingSearches": [
-    "كود خصم نون",
-    "توصيل مجاني",
-    "كود نمشي"
+    "ليفيل شوز",
+    "نون",
+    "ممزورلد",
+    "باث اند بادي"
   ]
 }
