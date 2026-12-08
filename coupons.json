@@ -1,5 +1,5 @@
 {
-  "version": "1.0.0",
+  "version": "1.0.1",
   "updatedAt": "2026-11-12T12:31:38.721Z",
   "announcementAr": "🎉 أقوى عروض اليوم في الرياض وجميع المدن - وفّر حتى 70% مع كبرى المتاجر العالمية والمحلية!",
   "announcementEn": "🎉 Today's top offers in Riyadh and all cities - Save up to 70% on top global & local brands!",
@@ -1733,7 +1733,7 @@
         "SA",
         "AE"
       ],
-      "code": "NJ5",
+      "code": "DS1",
       "discount": "5% خصم",
       "discountType": "percentage",
       "discountValue": "5",
